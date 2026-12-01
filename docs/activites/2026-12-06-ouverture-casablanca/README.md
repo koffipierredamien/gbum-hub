@@ -2,39 +2,54 @@
 
 Thème : **La communion fraternelle des disciples** (Actes 2.42).
 
-Tout ce qu'il faut pour organiser l'activité, en fichiers à transmettre tels quels
-(WhatsApp, courriel, impression). Aucun compte n'est nécessaire pour les ouvrir.
+Chaque chose a son fichier, modifiable et imprimable. Les fichiers « à imprimer »
+sont des PDF prêts à l'emploi ; les autres s'ouvrent dans Excel, PowerPoint ou
+Word (et dans Google Sheets, Slides ou Docs).
 
-| Fichier                           | Pour qui                        | Ce qu'il contient                                                                                                                                       |
-| --------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `plan-complet.pdf`                | Bureau de ville                 | Les cinq jours, la mobilisation, le programme de 2 h 30, la présentation interactive, les jeux, communication, finances, cuisine, salle, fiches de suivi |
-| `fiche-mobilisation.pdf`          | Responsables des neuf cellules  | La règle de chaque GBUssien, les quatre gestes, le message WhatsApp, le script d'appel, le tableau des chiffres                                         |
-| `suivi-ouverture-casablanca.xlsx` | Bureau + responsables de pôles  | Tableau de bord, chiffres par cellule, 30 tâches avec statut et échéance, budget                                                                        |
+## Les fichiers
+
+| Fichier                                         | Pour qui                    | Ce qu'il contient                                                                                                    |
+| ----------------------------------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `01-programme.xlsx`                             | Bureau de ville             | Le programme de 15 h à 17 h 30, le déroulé de la présentation de 40 min, qui fait quoi. Les heures se recalculent seules. |
+| `02-presentation/le-gbu-c-est-quoi.pptx`        | Présentateurs               | 27 diapositives : accueil, thème, programme, Levez-vous si…, vidéo, quiz vrai ou faux, témoignages, cellules. Notes de l'orateur sous chaque diapositive. |
+| `02-presentation/panneaux-vrai-faux-a-imprimer.pdf` | Technique               | Les deux panneaux du quiz, A4 paysage                                                                                |
+| `03-jeux/jeu-1-bingo-fraternel.docx`            | Animateur des jeux          | Fiche du brise-glace                                                                                                 |
+| `03-jeux/jeu-1-bingo-grilles-a-imprimer.pdf`    | Animateur des jeux          | 12 grilles différentes, 2 par page                                                                                   |
+| `03-jeux/jeu-2-le-corps.docx`                   | Animateur des jeux          | Fiche du jeu des membres du corps (1 Corinthiens 12)                                                                 |
+| `03-jeux/jeu-2-le-corps-cartes-a-imprimer.pdf`  | Animateur des jeux          | Une page par équipe : 5 cartes de rôles et la carte mission                                                          |
+| `03-jeux/jeu-3-binomes-de-la-bible.docx`        | Animateur des jeux          | Fiche du jeu des binômes                                                                                             |
+| `03-jeux/jeu-3-binomes-etiquettes-a-imprimer.pdf` | Animateur des jeux        | La liste de l'animateur, puis 63 étiquettes à découper                                                               |
+| `03-jeux/jeu-4-la-toile.docx`                   | Responsable de ville        | Fiche du jeu de clôture (pelote de laine)                                                                            |
+| `03-jeux/jeux-en-reserve.docx`                  | Animateur des jeux          | Récits mimés et fardeau partagé                                                                                      |
+| `03-jeux/jeux-en-reserve-cartes-mimes-a-imprimer.pdf` | Animateur des jeux    | 12 cartes à mimer                                                                                                    |
+| `04-mobilisation/fiche-responsables-de-cellule.docx` | Responsables de cellule | Règle, priorités, quatre gestes, message WhatsApp, script d'appel, chiffres, ordre du jour de la réunion             |
+| `05-suivi-cellules-taches-budget.xlsx`          | Bureau + pôles              | Tableau de bord, chiffres des 9 cellules, 30 tâches, budget                                                          |
+| `06-accueil/badges-a-imprimer.pdf`              | Accueil                     | Badges « Bonjour, je m'appelle », une page de 8 par couleur d'équipe (6 couleurs)                                    |
+
+## Ce qu'il faut imprimer
+
+| Accessoire               | Combien                                                                    |
+| ------------------------ | -------------------------------------------------------------------------- |
+| Badges                   | Une page de 8 badges par couleur et par tranche de 8 personnes : pour 80 personnes, 10 pages (les 6 couleurs, puis 4 en plus) |
+| Grilles de bingo         | Une grille par personne : pour 80 personnes, 40 pages                      |
+| Cartes du Corps          | Une page par équipe de 5 : pour 80 personnes, 16 pages                     |
+| Étiquettes des binômes   | Les 4 pages, une seule fois (63 étiquettes)                               |
+| Panneaux VRAI / FAUX     | Les 2 pages, une seule fois                                               |
+| Cartes à mimer           | La page, une seule fois (si le jeu en réserve est joué)                   |
 
 ## Suivre à plusieurs, en direct
 
-Le classeur se partage le mieux par **Google Sheets** :
-
-1. Ouvrir [sheets.google.com](https://sheets.google.com) → **Fichier › Importer** →
-   déposer `suivi-ouverture-casablanca.xlsx`.
-2. **Partager** → « Toute personne disposant du lien » → **Éditeur**.
-3. Envoyer le lien aux responsables de cellules et de pôles.
-
-Chacun remplit les cases crème : ses chiffres mercredi et jeudi à 21 h, vendredi à
-20 h, et le statut de ses tâches. Le tableau de bord, les totaux, le taux par
-cellule et le **chiffre pour la cuisine** (confirmés de vendredi + 15 %) se
-calculent seuls. Une tâche dont l'échéance est passée apparaît en orange.
-
-## Compter les inscrits
-
-Le lien d'inscription de l'activité dans GBU Connect (inscriptions ouvertes aux
-invités sans compte) reste la source du nombre d'inscrits. Le classeur ajoute ce
-que le lien ne voit pas : les personnes qui ont dit oui de vive voix.
+Importer `05-suivi-cellules-taches-budget.xlsx` dans Google Sheets
+(**Fichier › Importer**), puis **Partager** → « Toute personne disposant du lien »
+→ **Éditeur**. Chacun remplit les cases crème ; les totaux, les taux et le chiffre
+pour la cuisine (confirmés de vendredi + 15 %) se calculent seuls.
 
 ## À compléter avant de diffuser
 
-- L'adresse de la salle, dans l'affiche et le message type.
-- Le lien de la vidéo et le lien d'inscription, dans le message type.
-- Le responsable de chaque tâche, et l'objectif de chaque cellule (réunion du
-  mardi 1er décembre).
-- Les anecdotes et les trois témoins : à réunir auprès des anciens d'ici jeudi.
+- L'adresse de la salle (programme, message WhatsApp).
+- Le lien de la vidéo et le lien d'inscription GBU Connect (message WhatsApp).
+- La vidéo elle-même, dans la diapositive 6 de la présentation (la note de la
+  diapositive dit comment).
+- Les prénoms des trois témoins (diapositives 20, 23 et 25) et des intervenants
+  (feuille « Intervenants » du programme).
+- L'objectif de chaque cellule, et le responsable de chaque tâche.
